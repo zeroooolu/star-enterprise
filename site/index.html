@@ -4367,18 +4367,6 @@ integrationDialog?.addEventListener('close',()=>{integrationZoomContent?.replace
 
 
 
-// Prefer the channel logo from the existing Star contract preset.
-fetch('/api/dsp-logos?only=quanminkge')
-  .then(response=>response.ok?response.json():null)
-  .then(payload=>{
-    const logo=payload&&payload.logo;
-    if(typeof logo==='string'&&logo.startsWith('data:image/')){
-      document.querySelectorAll('img[data-dsp-logo="全民K歌"]').forEach(image=>{image.src=logo});
-    }
-  })
-  .catch(()=>{});
-
-
 if('scrollRestoration' in history)history.scrollRestoration='manual';
 render(location.pathname,location.hash);
 </script>

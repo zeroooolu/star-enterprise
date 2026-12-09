@@ -21,14 +21,13 @@ RUN set -eux; \
     chown -R 1000:1000 /var/cache/nginx /var/log/nginx /run /etc/nginx/conf.d
 
 # 站点内容
-COPY prototype-v4 /usr/share/nginx/html/prototype-v4
-COPY enterprise-admin /usr/share/nginx/html/enterprise-admin
+COPY site /usr/share/nginx/html
 
-# 路由重写、平台 logo 代理与压缩规则
+# 站点路由和静态资源规则
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 
-# 去除基础镜像自带的欢迎页，避免存在路由范围外的内容
-RUN rm -f /usr/share/nginx/html/index.html /usr/share/nginx/html/50x.html; \
+# 设置静态文件权限，并移除基础镜像错误页
+RUN rm -f /usr/share/nginx/html/50x.html; \
     chown -R 1000:1000 /usr/share/nginx/html
 
 USER 1000:1000
