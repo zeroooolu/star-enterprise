@@ -833,47 +833,7 @@
 /* Keep all fee-overview text readable on narrow phones. */
 @media(max-width:600px){.api-v2 .api-v2-billing-strip{grid-template-columns:minmax(0,1fr)}}
 </style>
-<style id="enterprise-distribution-styles">
-[data-page="home"] .home-distribution .dsp-heading{max-width:820px;margin-bottom:28px}
-[data-page="home"] .home-distribution .dsp-heading h2{color:#fff;font-size:clamp(32px,4.1vw,48px);line-height:1.18;letter-spacing:-.035em;margin:0 0 14px;text-wrap:balance}
-[data-page="home"] .home-distribution .dsp-heading h2 strong{color:#86b8ff;font-weight:inherit}
-[data-page="home"] .home-distribution .dsp-heading p{font-size:16px;line-height:1.75;color:#b9c6d8;max-width:740px;margin:0}
-.home-distribution .dsp-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
-.home-distribution .dsp-tabs button,.home-distribution .dsp-more{font:inherit;cursor:pointer;border:1px solid rgba(167,192,230,.22);background:rgba(255,255,255,.045);color:#c7d3e5;border-radius:8px;min-height:38px;padding:8px 13px;font-size:13px;line-height:1.4;transition:background .16s,border-color .16s,color .16s}
-.home-distribution .dsp-tabs button:hover,.home-distribution .dsp-tabs button[aria-pressed="true"],.home-distribution .dsp-more:hover{border-color:#79a9f5;background:rgba(80,138,237,.22);color:#fff}
-.home-distribution button:focus-visible{outline:2px solid #93bdff;outline-offset:3px}
-.home-distribution .dsp-panel{border:1px solid rgba(167,192,230,.18);border-radius:14px;background:rgba(255,255,255,.035);padding:20px}
-.home-distribution .dsp-panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
-.home-distribution .dsp-panel-head strong{font-size:14px;color:#eaf0fa}
-.home-distribution .dsp-count{font-size:12px;color:#a9b9cf}
-.home-distribution .dsp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.home-distribution .dsp-card{min-width:0;min-height:64px;display:flex;align-items:center;gap:11px;padding:11px 12px;border:1px solid rgba(167,192,230,.12);border-radius:9px;background:rgba(255,255,255,.045)}
-.home-distribution .dsp-card:hover{border-color:rgba(139,183,250,.5)}
-.home-distribution .dsp-mark{width:36px;height:36px;flex:0 0 36px;display:grid;place-items:center;background:#fff;border-radius:8px;overflow:hidden}
-.home-distribution .dsp-mark img,.home-distribution .dsp-sprite,.home-distribution .dsp-mark svg{display:block;width:24px;height:24px;object-fit:contain}
-.home-distribution .dsp-mark img.dsp-wide{width:30px}
-.home-distribution .dsp-mark svg{fill:none;stroke:#5476b7;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.home-distribution .dsp-sprite{background-repeat:no-repeat;background-size:264px 24px}
-.home-distribution .dsp-sprite.dsp-vertical{background-size:24px 120px;background-position:0 -48px}
-.home-distribution .dsp-label{display:grid;gap:3px;min-width:0}
-.home-distribution .dsp-label strong{font-size:13px;font-weight:600;color:#edf3fc;line-height:1.4;overflow-wrap:anywhere}
-.home-distribution .dsp-label small{font-size:11px;color:#aabbd2;line-height:1.4}
-.home-distribution .dsp-more-wrap{display:flex;justify-content:center;margin-top:18px}
-.home-distribution .dsp-more[hidden]{display:none}
-.home-distribution .dsp-more svg{width:14px;height:14px;vertical-align:middle;margin-left:7px;fill:none;stroke:currentColor;stroke-width:1.6}
-.home-distribution .dsp-more[aria-expanded="true"] svg{transform:rotate(180deg)}
-.home-distribution .dsp-note{color:#a9b9cf;font-size:12px;line-height:1.65;margin:14px 0 0}
-[data-page="home"] .home-distribution .dsp-capabilities{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
-[data-page="home"] .home-distribution .dsp-capabilities>div{min-width:0;border-top:1px solid rgba(167,192,230,.2);padding:19px 0 0}
-.home-distribution .dsp-capabilities svg{width:24px;height:24px;display:block;margin-bottom:12px;fill:none;stroke:#86b8ff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.home-distribution .dsp-capabilities b{display:block;font-size:15px;color:#fff;margin-bottom:6px}
-.home-distribution .dsp-capabilities span{display:block;font-size:13px;color:#a9b9cf;line-height:1.65}
-.home-distribution .dsp-action{display:flex;justify-content:center}
-[data-page="home"] .home-distribution .dsp-action .btn{margin-top:28px}
-@media(max-width:820px){.home-distribution .dsp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-distribution .dsp-panel{padding:14px}[data-page="home"] .home-distribution .dsp-capabilities{gap:16px}}
-@media(max-width:560px){[data-page="home"] .home-distribution{padding-top:76px}.home-distribution .dsp-tabs{gap:6px}.home-distribution .dsp-tabs button{font-size:12px;padding:7px 9px}.home-distribution .dsp-card{padding:9px 8px;gap:8px;min-height:58px}.home-distribution .dsp-mark{width:30px;height:30px;flex-basis:30px}.home-distribution .dsp-label strong{font-size:12px}[data-page="home"] .home-distribution .dsp-capabilities{grid-template-columns:1fr;gap:14px}.home-distribution .dsp-panel-head{gap:6px;flex-wrap:wrap}}
-@media(max-width:359px){.home-distribution .dsp-grid{grid-template-columns:1fr}}
-</style>
+<link rel="stylesheet" href="/assets/enterprise-distribution.css?v=20261215-v2">
 </head>
 <body>
 <header class="site-nav">
@@ -916,27 +876,43 @@
 
   <section class="section dark home-distribution" id="home-channels">
     <div class="container">
-      <div class="dsp-heading reveal">
-        <span class="eyebrow light">GLOBAL DISTRIBUTION</span>
-        <h2>全球 <strong>100+</strong> 渠道，统一管理音乐发行</h2>
-        <p>连接全球主流音乐平台及多元数字内容分发渠道，通过统一的发行流程，完成内容提交、状态跟踪与持续维护。</p>
+      <div class="dsp-hero reveal">
+        <div class="dsp-hero-copy">
+          <span class="eyebrow light">GLOBAL DISTRIBUTION</span>
+          <h2><strong>100+</strong><span>全球音乐发行渠道</span></h2>
+          <p>连接全球主流音乐平台及多元数字内容分发渠道，统一管理音乐发行，完成内容提交、状态跟踪与持续维护。</p>
+        </div>
+        <svg class="dsp-network" viewBox="0 0 360 220" aria-hidden="true" focusable="false">
+          <defs><radialGradient id="dsp-network-glow"><stop stop-color="#5593ef" stop-opacity=".24"/><stop offset="1" stop-color="#5593ef" stop-opacity="0"/></radialGradient><linearGradient id="dsp-network-line" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#aacfff" stop-opacity=".85"/><stop offset="1" stop-color="#5b91e0" stop-opacity=".28"/></linearGradient></defs>
+          <circle cx="181" cy="110" r="106" fill="url(#dsp-network-glow)"/>
+          <g fill="none" stroke="#7399cf" stroke-width=".8" opacity=".42"><circle cx="181" cy="110" r="90"/><ellipse cx="181" cy="110" rx="58" ry="90"/><ellipse cx="181" cy="110" rx="22" ry="90"/><ellipse cx="181" cy="110" rx="90" ry="33"/><ellipse cx="181" cy="73" rx="82" ry="22"/><ellipse cx="181" cy="147" rx="82" ry="22"/><path d="M91 110h180M181 20v180"/><ellipse cx="181" cy="110" rx="149" ry="47" transform="rotate(-23 181 110)" stroke-dasharray="3 7" opacity=".6"/></g>
+          <g fill="none" stroke="url(#dsp-network-line)" stroke-width="1.3" stroke-linecap="round"><path d="M112 77Q180 12 246 96M112 77Q166 68 209 146M145 145Q167 28 232 60M209 146Q267 136 246 96M145 145Q190 177 209 146M232 60Q272 57 285 115"/><path d="M75 132Q93 81 112 77M246 96Q298 80 320 71M145 145Q115 179 70 177" stroke-dasharray="3 5"/></g>
+          <g fill="#8ebdff" opacity=".13"><circle cx="112" cy="77" r="12"/><circle cx="246" cy="96" r="11"/><circle cx="145" cy="145" r="10"/><circle cx="209" cy="146" r="10"/><circle cx="232" cy="60" r="8"/></g>
+          <g fill="#a3ccff"><circle cx="112" cy="77" r="3.5"/><circle cx="246" cy="96" r="3.5"/><circle cx="145" cy="145" r="3"/><circle cx="209" cy="146" r="3"/><circle cx="232" cy="60" r="3"/><circle cx="285" cy="115" r="2"/><circle cx="75" cy="132" r="2"/><circle cx="320" cy="71" r="2"/><circle cx="70" cy="177" r="2"/></g>
+        </svg>
       </div>
       <div class="dsp-directory reveal" data-enterprise-channels>
-        <div class="dsp-tabs" role="group" aria-label="发行渠道分类"></div>
-        <div class="dsp-panel" id="enterprise-channel-panel" role="region" aria-label="全球发行与授权渠道目录">
-          <div class="dsp-panel-head"><strong data-channel-title>全部渠道</strong><span class="dsp-count" data-channel-count aria-live="polite">正在加载渠道目录</span></div>
-          <div class="dsp-grid" data-channel-grid></div>
-          <div class="dsp-more-wrap"><button type="button" class="dsp-more" data-channel-more aria-expanded="false" aria-controls="enterprise-channel-panel" hidden><span>查看其余渠道</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 7 5 5 5-5"/></svg></button></div>
+        <div class="dsp-tabs" role="tablist" aria-label="发行渠道分类"></div>
+        <div class="dsp-panel" id="enterprise-channel-panel" role="tabpanel" aria-label="全球发行与授权渠道目录">
+          <div class="dsp-panel-head"><span class="dsp-count" data-channel-count role="status" aria-live="polite">正在加载渠道目录</span></div>
+          <div class="dsp-grid" id="enterprise-channel-grid" data-channel-grid></div>
+          <div class="dsp-actions" data-channel-actions hidden>
+            <button type="button" data-channel-more aria-controls="enterprise-channel-grid" hidden><span>查看更多渠道</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 7 5 5 5-5"/></svg></button>
+            <button type="button" data-channel-all aria-controls="enterprise-channel-grid" hidden>查看全部</button>
+            <button type="button" data-channel-collapse aria-controls="enterprise-channel-grid" hidden>收起列表<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 13 5-5 5 5"/></svg></button>
+          </div>
           <noscript><p>代表性渠道：Spotify、Apple Music、QQ 音乐、网易云音乐、YouTube Music、TikTok 等。</p></noscript>
         </div>
-        <p class="dsp-note">以上为看见音乐整体发行与授权渠道网络，按渠道条目统计，同一品牌可能存在多个条目；商用授权不等同于常规发行。企业版实际可交付范围以服务配置、合作协议、作品权属及平台准入规则为准。</p>
+        <p class="dsp-note">目录为看见音乐整体发行与授权网络（按渠道条目计，同品牌可能有多项；商用授权不等同于常规发行）。企业版实际交付范围以服务配置、合作协议、作品权属及平台准入规则为准。</p>
       </div>
-      <div class="dsp-capabilities reveal">
-        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m-5 5 5-5 5 5M4 15v5h16v-5"/></svg><b>统一提交</b><span>集中准备发行资料，一次选择多个目标平台。</span></div>
-        <div><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="m7 9 1.5 1.5L11 8m2 2h4m-10 6 1.5 1.5L11 15m2 2h4"/></svg><b>统一跟踪</b><span>查看各平台审核、处理中、已上线和失败状态。</span></div>
-        <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10a8 8 0 0 0-14-4L3 9m0-5v5h5m-4 5a8 8 0 0 0 14 4l3-3m0 5v-5h-5"/></svg><b>统一维护</b><span>发行后的修改、更新和下架继续在同一平台处理。</span></div>
+      <div class="dsp-workflow reveal">
+        <div class="dsp-workflow-head"><h3>企业级发行全流程管理</h3><a class="dsp-cta" href="/product" data-route>了解发行能力 <span aria-hidden="true">→</span></a></div>
+        <ol class="dsp-capabilities">
+          <li class="dsp-step"><div class="dsp-step-rail"><span class="dsp-step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m-5 5 5-5 5 5M4 15v5h16v-5"/></svg></span><small aria-hidden="true">01</small><span class="dsp-step-line" aria-hidden="true"></span></div><b>统一提交</b><p>集中准备发行资料，一次选择多个目标平台。</p></li>
+          <li class="dsp-step"><div class="dsp-step-rail"><span class="dsp-step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="m7 9 1.5 1.5L11 8m2 2h4m-10 6 1.5 1.5L11 15m2 2h4"/></svg></span><small aria-hidden="true">02</small><span class="dsp-step-line" aria-hidden="true"></span></div><b>统一跟踪</b><p>查看各平台审核、处理中、已上线和失败状态。</p></li>
+          <li class="dsp-step"><div class="dsp-step-rail"><span class="dsp-step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10a8 8 0 0 0-14-4L3 9m0-5v5h5m-4 5a8 8 0 0 0 14 4l3-3m0 5v-5h-5"/></svg></span><small aria-hidden="true">03</small></div><b>统一维护</b><p>发行后的修改、更新和下架继续在同一平台处理。</p></li>
+        </ol>
       </div>
-      <div class="dsp-action reveal"><a class="btn btn-white" href="/product" data-route>了解发行能力</a></div>
     </div>
   </section>
 
@@ -4436,81 +4412,7 @@ if('scrollRestoration' in history)history.scrollRestoration='manual';
 render(location.pathname,location.hash);
 </script>
 <script src="/assets/kjson-reference.js"></script>
-<script src="/assets/enterprise-channels.js?v=20261215"></script>
-<script>
-(function(){
-  const root=document.querySelector('[data-enterprise-channels]');
-  if(!root)return;
-  const data=window.enterpriseChannelDirectory;
-  const count=root.querySelector('[data-channel-count]');
-  if(!data||!Array.isArray(data.groups)){count.textContent='渠道目录暂不可用';return;}
-  const tabs=root.querySelector('.dsp-tabs'),grid=root.querySelector('[data-channel-grid]'),title=root.querySelector('[data-channel-title]'),more=root.querySelector('[data-channel-more]');
-  const preview=12,featuredByGroup=[5,4,2,1,0,0];
-  const featured=[],remaining=[];
-  data.groups.forEach((group,index)=>{featured.push(...group.items.slice(0,featuredByGroup[index]));remaining.push(...group.items.slice(featuredByGroup[index]));});
-  const groups=[{id:'all',title:'全部',items:[...featured,...remaining]},...data.groups];
-  let active=groups[0],expanded=false;
-  const requests=new Map();
-  function getArtwork(id){
-    if(!id)return Promise.resolve(null);
-    if(window.enterpriseChannelArtwork?.[id])return Promise.resolve(window.enterpriseChannelArtwork[id]);
-    const number=Number(id.slice(1));
-    if(!Number.isInteger(number)||number<0||number>=data.assets.length)return Promise.resolve(null);
-    const start=Math.floor(number/16)*16;
-    if(!requests.has(start)){
-      const pending=new Promise(resolve=>{
-        const script=document.createElement('script');
-        script.src='/assets/enterprise-channel-artwork-'+start+'.js?v=20261215';
-        script.onload=()=>resolve(true);script.onerror=()=>{script.remove();resolve(false)};
-        document.head.appendChild(script);
-      });
-      requests.set(start,pending);
-      pending.then(ok=>{if(!ok)requests.delete(start)});
-    }
-    return requests.get(start).then(()=>window.enterpriseChannelArtwork?.[id]||null);
-  }
-  function fallback(mark){
-    mark.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13M9 8l12-2"/><ellipse cx="6" cy="18" rx="3" ry="2"/><ellipse cx="18" cy="16" rx="3" ry="2"/></svg>';
-  }
-  function card(item){
-    const article=document.createElement('article');article.className='dsp-card';
-    const mark=document.createElement('span');mark.className='dsp-mark';mark.setAttribute('aria-hidden','true');fallback(mark);
-    const label=document.createElement('div');label.className='dsp-label';
-    const name=document.createElement('strong');name.textContent=item.name;label.appendChild(name);
-    if(item.entry||item.consult){const note=document.createElement('small');note.textContent=item.entry||'交付前需确认';label.appendChild(note)}
-    article.append(mark,label);
-    getArtwork(item.artwork).then(src=>{
-      if(!src||!mark.isConnected)return;
-      if(item.spriteOffset!==undefined||item.verticalSprite){
-        const sprite=document.createElement('span');sprite.className='dsp-sprite'+(item.verticalSprite?' dsp-vertical':'');
-        sprite.style.backgroundImage='url("'+src+'")';
-        if(!item.verticalSprite)sprite.style.backgroundPosition=-(item.spriteOffset*24)+'px 0';
-        mark.replaceChildren(sprite);
-      }else{
-        const image=document.createElement('img');image.alt='';image.loading='lazy';image.decoding='async';if(item.wideLogo)image.className='dsp-wide';
-        image.addEventListener('error',()=>fallback(mark),{once:true});image.src=src;mark.replaceChildren(image);
-      }
-    });
-    return article;
-  }
-  function draw(){
-    const items=expanded?active.items:active.items.slice(0,preview);
-    title.textContent=active.id==='all'?'全部渠道':active.title;
-    count.textContent='展示 '+items.length+' / '+active.items.length+' 项';
-    grid.replaceChildren(...items.map(card));
-    tabs.querySelectorAll('button').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.group===active.id)));
-    more.hidden=active.items.length<=preview;more.setAttribute('aria-expanded',String(expanded));
-    more.querySelector('span').textContent=expanded?'收起列表':'查看其余 '+Math.max(0,active.items.length-preview)+' 项';
-  }
-  groups.forEach(group=>{
-    const button=document.createElement('button');button.type='button';button.dataset.group=group.id;button.textContent=group.title;
-    button.setAttribute('aria-controls','enterprise-channel-panel');button.setAttribute('aria-pressed',String(group.id===active.id));
-    button.addEventListener('click',()=>{active=group;expanded=false;draw()});
-    tabs.appendChild(button);
-  });
-  more.addEventListener('click',()=>{expanded=!expanded;draw();if(!expanded){const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;root.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'});}});
-  draw();
-})();
-</script>
+<script src="/assets/enterprise-channels.js?v=20261215-v2"></script>
+<script src="/assets/enterprise-distribution.js?v=20261215-v2"></script>
 </body>
 </html>
